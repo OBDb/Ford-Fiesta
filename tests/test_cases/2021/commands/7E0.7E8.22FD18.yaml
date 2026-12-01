@@ -12,3 +12,6 @@ test_cases:
 - expected_values:
     FIESTA_AC_P_7E0: 0
   response: 7E80762FD18000E6F87
+- expected_values:
+    FIESTA_AC_P_7E0: 0
+  response: 7E80762FD18000E860C

@@ -7,6 +7,9 @@ test_cases:
     FIESTA_ETC_TRIM_LRN: 0.17188
   response: '7E8056203380058'
 - expected_values:
+    FIESTA_ETC_TRIM_LRN: -0.19141
+  response: 7E805620338FF9E
+- expected_values:
     FIESTA_ETC_TRIM_LRN: -0.15039
   response: 7E805620338FFB3
 - expected_values:
