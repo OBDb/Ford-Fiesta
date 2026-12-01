@@ -7,8 +7,8 @@ test_cases:
     FIESTA_ETC_ANG_ACT: 2.99219
   response: 7E80562093C05FC
 - expected_values:
-    FIESTA_ETC_ANG_ACT: 38.50781
-  response: 7E80562093C4D04
+    FIESTA_ETC_ANG_ACT: 23.5
+  response: 7E80562093C2F00
 - expected_values:
     FIESTA_ETC_ANG_ACT: 59.4375
   response: 7E80562093C76E0

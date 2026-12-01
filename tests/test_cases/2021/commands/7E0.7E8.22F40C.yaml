@@ -7,5 +7,5 @@ test_cases:
     FIESTA_RPM: 2047.5
   response: 7E80562F40C1FFE
 - expected_values:
-    FIESTA_RPM: 2382.25
-  response: 7E80562F40C2539
+    FIESTA_RPM: 2565.75
+  response: 7E80562F40C2817
