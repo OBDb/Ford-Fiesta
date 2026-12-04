@@ -4,11 +4,11 @@ test_cases:
     FIESTA_ECT: 43.76562
   response: 7E80562038F0AF1
 - expected_values:
-    FIESTA_ECT: 84.14062
-  response: 7E80562038F1509
-- expected_values:
     FIESTA_ECT: 91.98438
   response: 7E80562038F16FF
 - expected_values:
-    FIESTA_ECT: 93.89062
-  response: 7E80562038F1779
+    FIESTA_ECT: 92.01562
+  response: 7E80562038F1701
+- expected_values:
+    FIESTA_ECT: 96.5
+  response: 7E80562038F1820
