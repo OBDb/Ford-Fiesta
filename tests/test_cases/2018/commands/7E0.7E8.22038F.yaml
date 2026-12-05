@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.22038F
 test_cases:
 - expected_values:
-    FIESTA_ECT: 43.76562
-  response: 7E80562038F0AF1
+    FIESTA_ECT: 20.17188
+  response: 7E80562038F050B
 - expected_values:
     FIESTA_ECT: 91.98438
   response: 7E80562038F16FF
