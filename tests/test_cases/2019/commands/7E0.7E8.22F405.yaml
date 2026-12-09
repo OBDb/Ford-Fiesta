@@ -4,5 +4,5 @@ test_cases:
     FIESTA_CYL_HEAD_T_7E0_2: 46
   response: 7E80462F40556
 - expected_values:
-    FIESTA_CYL_HEAD_T_7E0_2: 83
-  response: 7E80462F4057B
+    FIESTA_CYL_HEAD_T_7E0_2: 91
+  response: 7E80462F40583

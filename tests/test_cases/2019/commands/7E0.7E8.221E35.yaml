@@ -4,5 +4,8 @@ test_cases:
     FIESTA_DES_TQ_CONV_SLIP: 4
   response: 7E805621E350010
 - expected_values:
+    FIESTA_DES_TQ_CONV_SLIP: 40
+  response: 7E805621E3500A0
+- expected_values:
     FIESTA_DES_TQ_CONV_SLIP: 1020
   response: 7E805621E350FF0
