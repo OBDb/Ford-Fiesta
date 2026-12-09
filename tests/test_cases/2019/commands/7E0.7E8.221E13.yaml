@@ -1,0 +1,32 @@
+command_id: 7E0.7E8.221E13
+test_cases:
+- expected_values:
+    FIESTA_ACT_TURBINE_SHFT_SPD: 576.75
+  response: 7E805621E130903
+- expected_values:
+    FIESTA_ACT_TURBINE_SHFT_SPD: 616.5
+  response: 7E805621E1309A2
+- expected_values:
+    FIESTA_ACT_TURBINE_SHFT_SPD: 853.25
+  response: 7E805621E130D55
+- expected_values:
+    FIESTA_ACT_TURBINE_SHFT_SPD: 912.5
+  response: 7E805621E130E42
+- expected_values:
+    FIESTA_ACT_TURBINE_SHFT_SPD: 912.75
+  response: 7E805621E130E43
+- expected_values:
+    FIESTA_ACT_TURBINE_SHFT_SPD: 917
+  response: 7E805621E130E54
+- expected_values:
+    FIESTA_ACT_TURBINE_SHFT_SPD: 935.75
+  response: 7E805621E130E9F
+- expected_values:
+    FIESTA_ACT_TURBINE_SHFT_SPD: 936
+  response: 7E805621E130EA0
+- expected_values:
+    FIESTA_ACT_TURBINE_SHFT_SPD: 945
+  response: 7E805621E130EC4
+- expected_values:
+    FIESTA_ACT_TURBINE_SHFT_SPD: 1383.75
+  response: 7E805621E13159F

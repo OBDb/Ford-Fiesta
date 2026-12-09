@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.221E1B
+test_cases:
+- expected_values:
+    FIESTA_ACT_OUTPUT_SHFT_SPD: 0
+  response: 7E805621E1B0000
+- expected_values:
+    FIESTA_ACT_OUTPUT_SHFT_SPD: 192.25
+  response: 7E805621E1B0301
+- expected_values:
+    FIESTA_ACT_OUTPUT_SHFT_SPD: 231.75
+  response: 7E805621E1B039F
+- expected_values:
+    FIESTA_ACT_OUTPUT_SHFT_SPD: 543
+  response: 7E805621E1B087C
