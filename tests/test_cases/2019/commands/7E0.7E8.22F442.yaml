@@ -7,14 +7,5 @@ test_cases:
     FIESTA_BAT_V_7E0: 14.304
   response: 7E80562F44237E0
 - expected_values:
-    FIESTA_BAT_V_7E0: 14.414
-  response: 7E80562F442384E
-- expected_values:
     FIESTA_BAT_V_7E0: 14.607
   response: 7E80562F442390F
-- expected_values:
-    FIESTA_BAT_V_7E0: 14.662
-  response: 7E80562F4423946
-- expected_values:
-    FIESTA_BAT_V_7E0: 14.69
-  response: 7E80562F4423962

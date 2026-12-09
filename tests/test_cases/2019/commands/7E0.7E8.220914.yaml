@@ -4,14 +4,11 @@ test_cases:
     FIESTA_APP1_V: 0.83203
   response: '7E8056209140354'
 - expected_values:
-    FIESTA_APP1_V: 0.83301
-  response: '7E8056209140355'
-- expected_values:
-    FIESTA_APP1_V: 0.83496
-  response: '7E8056209140357'
+    FIESTA_APP1_V: 0.93457
+  response: 7E80562091403BD
 - expected_values:
     FIESTA_APP1_V: 1.01953
   response: '7E8056209140414'
 - expected_values:
-    FIESTA_APP1_V: 1.1582
-  response: 7E80562091404A2
+    FIESTA_APP1_V: 1.33887
+  response: 7E805620914055B

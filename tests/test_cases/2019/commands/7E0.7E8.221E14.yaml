@@ -1,29 +1,11 @@
 command_id: 7E0.7E8.221E14
 test_cases:
 - expected_values:
-    FIESTA_ACT_TQ_CONV_SLIP: 21.75
-  response: 7E805621E140057
-- expected_values:
-    FIESTA_ACT_TQ_CONV_SLIP: 30.25
-  response: 7E805621E140079
-- expected_values:
-    FIESTA_ACT_TQ_CONV_SLIP: 32.75
-  response: 7E805621E140083
-- expected_values:
-    FIESTA_ACT_TQ_CONV_SLIP: 36.5
-  response: 7E805621E140092
-- expected_values:
-    FIESTA_ACT_TQ_CONV_SLIP: 45.75
-  response: 7E805621E1400B7
-- expected_values:
-    FIESTA_ACT_TQ_CONV_SLIP: 150.25
-  response: 7E805621E140259
+    FIESTA_ACT_TQ_CONV_SLIP: 7.5
+  response: 7E805621E14001E
 - expected_values:
     FIESTA_ACT_TQ_CONV_SLIP: 252.5
   response: 7E805621E1403F2
 - expected_values:
-    FIESTA_ACT_TQ_CONV_SLIP: 782.75
-  response: 7E805621E140C3B
-- expected_values:
-    FIESTA_ACT_TQ_CONV_SLIP: 860
-  response: 7E805621E140D70
+    FIESTA_ACT_TQ_CONV_SLIP: -157.25
+  response: 7E805621E14FD8B
