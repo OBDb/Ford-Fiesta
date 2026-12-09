@@ -4,5 +4,8 @@ test_cases:
     FIESTA_ACT_TURBINE_SHFT_SPD: 0
   response: 7E805621E130000
 - expected_values:
+    FIESTA_ACT_TURBINE_SHFT_SPD: 635.75
+  response: 7E805621E1309EF
+- expected_values:
     FIESTA_ACT_TURBINE_SHFT_SPD: 3129.25
   response: 7E805621E1330E5
