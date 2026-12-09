@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.220914
+test_cases:
+- expected_values:
+    FIESTA_APP1_V: 0.84766
+  response: '7E8056209140364'
+- expected_values:
+    FIESTA_APP1_V: 0.97852
+  response: 7E80562091403EA
+- expected_values:
+    FIESTA_APP1_V: 1.02734
+  response: 7E805620914041C
+- expected_values:
+    FIESTA_APP1_V: 1.5791
+  response: '7E8056209140651'
