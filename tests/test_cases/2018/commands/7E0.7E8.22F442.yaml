@@ -1,6 +1,15 @@
 command_id: 7E0.7E8.22F442
 test_cases:
 - expected_values:
+    FIESTA_BAT_V_7E0: 11.659
+  response: 7E80562F4422D8B
+- expected_values:
+    FIESTA_BAT_V_7E0: 12.651
+  response: 7E80562F442316B
+- expected_values:
+    FIESTA_BAT_V_7E0: 14.773
+  response: 7E80562F44239B5
+- expected_values:
     FIESTA_BAT_V_7E0: 14.828
   response: 7E80562F44239EC
 - expected_values:
@@ -18,3 +27,6 @@ test_cases:
 - expected_values:
     FIESTA_BAT_V_7E0: 14.966
   response: 7E80562F4423A76
+- expected_values:
+    FIESTA_BAT_V_7E0: 14.994
+  response: 7E80562F4423A92
