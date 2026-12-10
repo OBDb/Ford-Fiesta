@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.220429
+test_cases:
+- expected_values:
+    FIESTA_FUEL_T_7E0: -6.5625
+  response: 7E805620429FE5C
+- expected_values:
+    FIESTA_FUEL_T_7E0: -5.59375
+  response: 7E805620429FE9A
