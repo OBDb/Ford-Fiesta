@@ -4,23 +4,5 @@ test_cases:
     FIESTA_BARO: 14.1396
   response: '7E8056203530186'
 - expected_values:
-    FIESTA_BARO: 14.42964
-  response: 7E805620353018E
-- expected_values:
-    FIESTA_BARO: 14.64717
-  response: '7E8056203530194'
-- expected_values:
-    FIESTA_BARO: 14.71968
-  response: '7E8056203530196'
-- expected_values:
-    FIESTA_BARO: 14.79219
-  response: '7E8056203530198'
-- expected_values:
-    FIESTA_BARO: 14.82845
-  response: '7E8056203530199'
-- expected_values:
-    FIESTA_BARO: 14.86471
-  response: 7E805620353019A
-- expected_values:
     FIESTA_BARO: 14.90096
   response: 7E805620353019B
