@@ -4,9 +4,6 @@ test_cases:
     FIESTA_PCM_VEH_ODO: 91537.7
   response: 7E80762F4A6000DF7B1
 - expected_values:
-    FIESTA_PCM_VEH_ODO: 91545.8
-  response: 7E80762F4A6000DF802
-- expected_values:
     FIESTA_PCM_VEH_ODO: 91571.1
   response: 7E80762F4A6000DF8FF
 - expected_values:
@@ -15,3 +12,6 @@ test_cases:
 - expected_values:
     FIESTA_PCM_VEH_ODO: 91783.8
   response: 7E80762F4A6000E014E
+- expected_values:
+    FIESTA_PCM_VEH_ODO: 93772.8
+  response: 7E80762F4A6000E4F00
