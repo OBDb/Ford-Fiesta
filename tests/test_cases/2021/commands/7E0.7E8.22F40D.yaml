@@ -4,5 +4,5 @@ test_cases:
     FIESTA_VSS: 0
   response: 7E80462F40D00
 - expected_values:
-    FIESTA_VSS: 107
-  response: 7E80462F40D6B
+    FIESTA_VSS: 116
+  response: 7E80462F40D74
