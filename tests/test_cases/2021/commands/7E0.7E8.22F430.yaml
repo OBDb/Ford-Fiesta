@@ -18,3 +18,6 @@ test_cases:
 - expected_values:
     FIESTA_WARMUP_CLR: 191
   response: 7E80462F430BF
+- expected_values:
+    FIESTA_WARMUP_CLR: 204
+  response: 7E80462F430CC
