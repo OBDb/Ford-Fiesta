@@ -10,5 +10,5 @@ test_cases:
     FIESTA_TP_RL: 25.6
   response: '72E056228160200'
 - expected_values:
-    FIESTA_TP_RL: 41.4
-  response: 72E05622816033C
+    FIESTA_TP_RL: 40.9
+  response: '72E056228160332'
