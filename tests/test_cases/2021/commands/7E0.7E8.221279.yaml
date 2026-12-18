@@ -7,5 +7,5 @@ test_cases:
     FIESTA_IAT_SENS_V: 2.48289
   response: 7E80562127901FC
 - expected_values:
-    FIESTA_IAT_SENS_V: 2.75171
-  response: '7E8056212790233'
+    FIESTA_IAT_SENS_V: 2.6393
+  response: 7E805621279021C

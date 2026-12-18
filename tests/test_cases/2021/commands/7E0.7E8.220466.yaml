@@ -1,11 +1,8 @@
 command_id: 7E0.7E8.220466
 test_cases:
 - expected_values:
-    FIESTA_TIP_DES_ABS: 14.11025
-  response: 7E80562046631D1
-- expected_values:
-    FIESTA_TIP_DES_ABS: 14.71989
-  response: 7E80562046633F8
+    FIESTA_TIP_DES_ABS: 13.87016
+  response: 7E80562046630F8
 - expected_values:
     FIESTA_TIP_DES_ABS: 14.72875
   response: '7E8056204663400'

@@ -10,5 +10,5 @@ test_cases:
     FIESTA_DIST_DTC_CLR: 7168
   response: 7E80562F4311C00
 - expected_values:
-    FIESTA_DIST_DTC_CLR: 9332
-  response: 7E80562F4312474
+    FIESTA_DIST_DTC_CLR: 9497
+  response: 7E80562F4312519
