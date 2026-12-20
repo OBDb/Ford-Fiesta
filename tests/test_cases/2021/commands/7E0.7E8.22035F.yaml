@@ -7,8 +7,8 @@ test_cases:
     FIESTA_RO2_V: 0.74707
   response: 7E80562035F02FD
 - expected_values:
-    FIESTA_RO2_V: 0.75977
-  response: 7E80562035F030A
+    FIESTA_RO2_V: 0.75391
+  response: 7E80562035F0304
 - expected_values:
     FIESTA_RO2_V: 1
   response: 7E80562035F065E
