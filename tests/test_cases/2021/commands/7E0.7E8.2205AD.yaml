@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     FIESTA_PCM_CYL_2_KNK_COMB_PERF_CNT: 39
   response: 7E8046205AD27
+- expected_values:
+    FIESTA_PCM_CYL_2_KNK_COMB_PERF_CNT: 40
+  response: 7E8046205AD28
