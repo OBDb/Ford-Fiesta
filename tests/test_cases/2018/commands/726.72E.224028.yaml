@@ -7,5 +7,11 @@ test_cases:
     FIESTA_12V_SOC: 76
   response: 72E046240284C
 - expected_values:
+    FIESTA_12V_SOC: 77
+  response: 72E046240284D
+- expected_values:
+    FIESTA_12V_SOC: 78
+  response: 72E046240284E
+- expected_values:
     FIESTA_12V_SOC: 80
   response: '72E0462402850'
