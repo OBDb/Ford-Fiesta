@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.22F406
 test_cases:
 - expected_values:
-    FIESTA_STFT: -15.625
-  response: 7E80462F4066C
+    FIESTA_STFT: -26.5625
+  response: 7E80462F4065E
 - expected_values:
     FIESTA_STFT: 10.15625
   response: 7E80462F4068D
