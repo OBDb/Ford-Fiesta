@@ -4,5 +4,5 @@ test_cases:
     FIESTA_STFT: -26.5625
   response: 7E80462F4065E
 - expected_values:
-    FIESTA_STFT: 11.71875
-  response: 7E80462F4068F
+    FIESTA_STFT: 13.28125
+  response: 7E80462F40691
