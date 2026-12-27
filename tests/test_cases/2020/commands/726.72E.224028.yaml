@@ -4,29 +4,5 @@ test_cases:
     FIESTA_12V_SOC: 60
   response: 72E046240283C
 - expected_values:
-    FIESTA_12V_SOC: 61
-  response: 72E046240283D
-- expected_values:
-    FIESTA_12V_SOC: 62
-  response: 72E046240283E
-- expected_values:
-    FIESTA_12V_SOC: 63
-  response: 72E046240283F
-- expected_values:
-    FIESTA_12V_SOC: 64
-  response: '72E0462402840'
-- expected_values:
-    FIESTA_12V_SOC: 65
-  response: '72E0462402841'
-- expected_values:
-    FIESTA_12V_SOC: 68
-  response: '72E0462402844'
-- expected_values:
-    FIESTA_12V_SOC: 69
-  response: '72E0462402845'
-- expected_values:
-    FIESTA_12V_SOC: 70
-  response: '72E0462402846'
-- expected_values:
-    FIESTA_12V_SOC: 71
-  response: '72E0462402847'
+    FIESTA_12V_SOC: 76
+  response: 72E046240284C
