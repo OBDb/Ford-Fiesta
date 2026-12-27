@@ -10,6 +10,9 @@ test_cases:
     FIESTA_OAR: 0.08807
   response: 7E8056203E805A3
 - expected_values:
+    FIESTA_OAR: 0.10992
+  response: 7E8056203E80709
+- expected_values:
     FIESTA_OAR: -0.08191
   response: 7E8056203E8FAC2
 - expected_values:
