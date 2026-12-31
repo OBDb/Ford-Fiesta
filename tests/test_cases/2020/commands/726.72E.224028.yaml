@@ -4,5 +4,5 @@ test_cases:
     FIESTA_12V_SOC: 48
   response: '72E0462402830'
 - expected_values:
-    FIESTA_12V_SOC: 80
-  response: '72E0462402850'
+    FIESTA_12V_SOC: 84
+  response: '72E0462402854'
